@@ -1,1 +1,1 @@
-# konfig
+Conflict 1
